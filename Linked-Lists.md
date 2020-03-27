@@ -79,7 +79,19 @@ int main()
 }
 ```
 This is how you make a linked list.  
-Also, as we can see here the time taken for insertion is **O(n)**, We can also reduce it by keeping another pointer with us, **tail pointer**. Now, this tail pointer points to the last node of our linked list. So when we want to add another node, we can just get the tail node's pointer to point to the new node and move our tail pointer ahead to the node we just added. Now, try and implement this on your own.  
+Also, as we can see here the time taken for insertion is **O(n)**, We can also reduce it by keeping another pointer with us, **tail pointer**.  
+  
+The algorithm for adding a node where we have both head and tail pointers would be - 
+```code
+void addNode(int data)
+{
+    //create a new node with data call it node
+    (tail->next)<-node
+    tail<-tail->next
+}
+```
+As here, the insertion happens in **O(1)**. Now, try and implement this on your own.
+  
 
 
 
