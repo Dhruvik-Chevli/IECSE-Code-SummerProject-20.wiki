@@ -78,7 +78,6 @@ int main()
     ll.print();
 }
 ```
-This is how you make a linked list.  
 Also, as we can see here the time taken for insertion is **O(n)**, We can also reduce it by keeping another pointer with us, **tail pointer**.  
    
 ***  
@@ -99,7 +98,8 @@ As here, the insertion happens in **O(1)**. Now, try and implement this on your 
 
 ## Deleting a Node
 
-Now, this is where we get a major advantage of using a linked list over an array. Suppose, we had to delete an element in an array of **n** elements from the **ith** position. What would we have to do? We'd have to go to the **ith** position and move all the other **n-i** elements on it's right by one position each. So this would always take **O(n)**. Whereas in a linked list, what you can do is:
+Now, this is where we get a major advantage of using a linked list over an array. Suppose, we had to delete an element in an array of **n** elements from the **ith** position. What would we have to do? We'd have to go to the **ith** position and move all the other **n-i** elements on it's right by one position each. So this would always take **O(n)**.  
+Whereas in a linked list, what you can do is:
 
 ```code
 void delete(int i)
