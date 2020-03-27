@@ -16,7 +16,7 @@ Also, certain operations are faster in a linked list when compared to an array.
 
 Before we start with the operations like insertion and deletion in a linked list we will take a look at the basic structure of a linked list.
 
-## Creating a linked list
+## Creating and Insertion in a linked list
 
 When we think about it, a linked list is just a collection of nodes where every node contains the data that it is supposed to hold and the memory location or the address of the next node that it is connected to. Hence the insertion and creation of a linked list is done as follows.
 
@@ -91,7 +91,29 @@ void addNode(int data)
 }
 ```
 As here, the insertion happens in **O(1)**. Now, try and implement this on your own.
+
+##Deleting a Node
+
+Now, this is where we get a major advantage of using a linked list over an array. Suppose, we had to delete an element in an array of **n** elements from the **ith** position. What would we have to do? We'd have to go to the **ith** position and move all the other **n-i** elements on it's right by one position each. So this would always take **O(n)**. Whereas in a linked list, what you can do is:
+
+```code
+void delete(int i)
+{
+    j<-0
+    temp<-head
+    while(j<i-1) //0 based indexing
+    {
+        temp<-(temp->next)
+    }
+    (temp->next)<-(temp->next->next)
+    return
+}
+```
+
+Here what you do is change the address that the **(i-1)th** node points to, to point to the next to next element. 
+As a result, we lose what used to be our *ith* node.  
+Here the time complexity becomes **O(i)**, which even though is still linear is much faster than what it would be in a normal array, especially when **i is small**.
+
+
   
-
-
 
