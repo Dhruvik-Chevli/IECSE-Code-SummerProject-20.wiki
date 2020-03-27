@@ -1,0 +1,4 @@
+# Table Of Contents
+
+## Introduction
+- [Guidelines](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki)
