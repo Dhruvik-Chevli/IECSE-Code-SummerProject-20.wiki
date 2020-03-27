@@ -80,7 +80,12 @@ int main()
 ```
 This is how you make a linked list.  
 Also, as we can see here the time taken for insertion is **O(n)**, We can also reduce it by keeping another pointer with us, **tail pointer**.  
-  
+   
+***  
+**NOTE:**
+*'<-' in algorithmic notation means '='. For example 'a<-3' means 'a=3'.*   
+***
+      
 The algorithm for adding a node where we have both head and tail pointers would be - 
 ```code
 void addNode(int data)
@@ -92,7 +97,7 @@ void addNode(int data)
 ```
 As here, the insertion happens in **O(1)**. Now, try and implement this on your own.
 
-##Deleting a Node
+## Deleting a Node
 
 Now, this is where we get a major advantage of using a linked list over an array. Suppose, we had to delete an element in an array of **n** elements from the **ith** position. What would we have to do? We'd have to go to the **ith** position and move all the other **n-i** elements on it's right by one position each. So this would always take **O(n)**. Whereas in a linked list, what you can do is:
 
@@ -111,8 +116,12 @@ void delete(int i)
 ```
 
 Here what you do is change the address that the **(i-1)th** node points to, to point to the next to next element. 
-As a result, we lose what used to be our *ith* node.  
+As a result, we lose what used to be our **ith** node, we could also free the space for the node.  
 Here the time complexity becomes **O(i)**, which even though is still linear is much faster than what it would be in a normal array, especially when **i is small**.
+
+***
+*Once you lose the pointer that points to a node in a linked list, there is no way of accessing that node anymore.*
+***
 
 
   
