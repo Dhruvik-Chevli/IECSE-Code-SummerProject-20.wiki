@@ -1,0 +1,85 @@
+A linked list is a sequence of data structures which are connected via **links** i.e Pointers. Each element of the list contains the data, **item** and a pointer/link to the next element, **next**. It can be visualized as a chain of nodes where every node points to the next node.
+
+![](https://camo.githubusercontent.com/67f34cd848bf0382896e872cc327088ccb9f3668/68747470733a2f2f7777772e7475746f7269616c73706f696e742e636f6d2f646174615f737472756374757265735f616c676f726974686d732f696d616765732f6c696e6b65645f6c6973742e6a7067)
+
+First, let's try and understand some common terms used with linked lists -   
+1. **Node**: an item in a linked list is referred to as a **Node**. Each node contains a **piece of list data** and the **location** of the next node.
+2. **Link** of a node: The **location** of the next node is referred to as a **Link of the node**.
+3. **Head** of a Linked List: The **first** node in a linked list.
+4. **Head Pointer**: The pointer that points to the head node in a linked list.
+
+## Compared to Arrays
+
+While both arrays and linked lists might serve similar purposes but the basic difference is that, in an array, the space allocated has to be continuous while the same cannot be said for a linked list. In a linked list you create nodes that may have addresses that are quite distant from each other, but as **every node contains an address to the next node, we can access the whole linked list by only knowing the address of the head node**, that is what our **head pointer** does.
+
+Also, certain operations are faster in a linked list when compared to an array. 
+
+Before we start with the operations like insertion and deletion in a linked list we will take a look at the basic structure of a linked list.
+
+## Creating a linked list
+
+When we think about it, a linked list is just a collection of nodes where every node contains the data that it is supposed to hold and the memory location or the address of the next node that it is connected to. Hence the insertion and creation of a linked list is done as follows.
+
+```code
+#include<iostream>
+using namespace std;
+struct Node
+{
+    int data;
+    Node* next;
+};
+
+class linkedList
+{
+private:
+    Node *head;
+public:
+    linkedList()
+    {
+        head=NULL;
+    }
+    void addNode(int data)
+    {
+        Node* node=new Node;
+        node->data=data;
+        node->next=NULL;
+        if(!head)
+        {
+            head=node;
+        }
+        else
+        {
+            Node *temp=head;
+            while(temp->next)
+            {
+                temp=temp->next;
+            }
+            temp->next=node;
+        }
+        return;
+    }
+    void print()
+    {
+        Node* temp=head;
+        while(temp)
+        {
+            cout<<temp->data<<" ";
+            temp=temp->next;
+        }
+        cout<<endl;
+    }
+};
+int main()
+{
+    linkedList ll;
+    ll.addNode(1);
+    ll.addNode(2);
+    ll.addNode(3);
+    ll.print();
+}
+```
+This is how you make linked lists.  
+Also, as we can see here the time taken for insertion is **O(n)**, We can also reduce it by keeping another pointer with us, **tail pointer**. Now, this tail pointer points to the last node of our linked list. So when we want to add another node, we can just get the tail node's pointer to point to the new node and move our tail pointer ahead to the node we just added. Now, try and implement this on your own.  
+
+
+
