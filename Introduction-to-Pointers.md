@@ -1,1 +1,0 @@
-We start off with a discussion on one of the most fundamental topics in C++ ie: **Pointers**.
