@@ -22,7 +22,7 @@ string *ptr;  // declares a pointer which can store address of a string variable
 ptr = &club;  // pointer "ptr" is assigned the address of variable "club"
 *ptr = club;  // value of "ptr" is assigned the value of variable "club"
 
-cout << *ptr;  // gives output "IECSE"
+cout << *ptr;  // address strored in "ptr" is deferenced and we get output "IECSE"
 ```
 
 ## Dynamic Memory Allocation
