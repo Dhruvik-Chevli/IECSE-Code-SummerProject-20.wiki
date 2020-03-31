@@ -1,3 +1,5 @@
+## Pointers
+
 We start off with a discussion on one of the most fundamental topics in C++ ie: **Pointers**.<br>
 A pointer is basically a variable which stores the address of another variable. The general form of a pointer variable declaration is: <br>
 
@@ -22,6 +24,8 @@ ptr = &club;  // pointer "ptr" is assigned the address of variable "club"
 
 cout << *ptr;  // gives output "IECSE"
 ```
+
+## Dynamic Memory Allocation
 
 
 
