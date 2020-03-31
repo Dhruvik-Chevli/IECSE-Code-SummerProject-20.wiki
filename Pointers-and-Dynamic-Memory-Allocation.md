@@ -7,7 +7,7 @@ A pointer is basically a variable which stores the address of another variable. 
 
 `data_type` is the type of variable who's address can be stored in the pointer `ptr_name`.
 
- \*  is known as the **dereference operator** and & is known as the **reference operator**.<br>
+ `*`  is known as the **dereference operator** and `&` is known as the **reference operator**.<br>
 
 `&var` gives a reference to/address of the variable var, and `*` can dereference that address to give the value `var` holds.
 
