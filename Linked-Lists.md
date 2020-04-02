@@ -123,6 +123,40 @@ Here the time complexity becomes **O(i)**, which even though is still linear is 
 *Once you lose the pointer that points to a node in a linked list, there is no way of accessing that node anymore.*
 ***
 
+## Circular Linked List
+
+**Circular linked list** is a variation of the linked list structure where the
+next pointer of the last node points back to the first node, hence none of the
+pointer contain NULL value.
+
+## Doubly Linked List
+
+**Doubly linked list** is a variartion of the linked list structure where each
+node has an extra pointer, the previous pointer, which points to the previous
+link. The previous pointer of the first node is NULL and the next pointer of the
+last node is NULL.
+
+## Circular Doubly Linked List
+
+**Circular doubly linked list** is a variation of the linked list data structure
+where each node in circular linked list has a prev pointer to point to the
+previous node and a next pointer to point to the next node. Since the list is
+circular , the next pointer of the last node points to the first node and the
+prev pointer of the first node points to the last node. Hence , none of pointers
+contains NULL value. Thus, each node contains **three** fields, a data field a
+pointer pointing to previous node and a pointer pointing to next node
+
+![](https://media.geeksforgeeks.org/wp-content/uploads/Circular-doubly-linked-list.png)
+
+Following are advantages and disadvantages of circular doubly linked list:
+Advantages: • List can be traversed from both the directions i.e. from head to
+tail or from tail to head. • Jumping from head to tail or from tail to head is
+done in constant time O(1). Disadvantages • It takes slightly extra memory in
+each node to accommodate previous pointer. • Lots of pointers involved while
+implementing or doing operations on a list. So, pointers should be handled
+carefully otherwise data of the list may get lost.
+
+
 
   
 
