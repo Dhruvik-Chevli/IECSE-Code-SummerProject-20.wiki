@@ -134,7 +134,19 @@ pointer contain NULL value.
 **Doubly linked list** is a variartion of the linked list structure where each
 node has an extra pointer, the previous pointer, which points to the previous
 link. The previous pointer of the first node is NULL and the next pointer of the
-last node is NULL.
+last node is NULL. Hence the structure of the node looks like this:
+
+```
+struct Node
+{
+    int data;
+    Node* next;
+    Node* prev;
+};
+```
+Say we have a pointer to our current node as `Node* curr`, then<br>
+`curr -> next` points to the node after the current node.<br> 
+`curr -> prev` points to the node before the current node.
 
 ## Circular Doubly Linked List
 
