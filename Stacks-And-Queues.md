@@ -106,7 +106,7 @@ In this format, an array is used to maintain the order of the queue. The main co
 * array itself, **queue**
 Following is the algorithm to implement a queue (We initialize front and rear as 0):      
 
-**Enqueue:  **      
+**Enqueue:**      
 ```
 begin procedure enqueue: queue, data
 
@@ -119,7 +119,7 @@ begin procedure enqueue: queue, data
 
 end procedure
 ```
-**Dequeue: **    
+**Dequeue:**    
 ```
 begin procedure dequeue: queue
 
