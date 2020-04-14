@@ -6,3 +6,5 @@
 ## Task 1
 - [Pointers and Dynamic Memory Allocation](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Pointers-and-Dynamic-Memory-Allocation)
 - [Linked Lists](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Linked-Lists)
+## Task 2
+- [Stacks And Queues] (https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Stacks-And-Queues)
