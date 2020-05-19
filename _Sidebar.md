@@ -10,3 +10,5 @@
 - [Stacks And Queues](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Stacks-And-Queues)
 ## Task 3
 - [Binary Trees](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Binary-Tree)
+## Task 4
+- [Heaps](https://github.com/Dhruvik-Chevli/IECSE-Code-SummerProject-20/wiki/Heaps)
